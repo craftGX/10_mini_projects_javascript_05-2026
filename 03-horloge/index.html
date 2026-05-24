@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Horloge JavaScript</title>
+    <style>
+      body {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        background: #282c34;
+        color: white;
+        font-family: Arial, sans-serif;
+      }
+      .clock {
+        text-align: center;
+        padding: 30px;
+        border-radius: 12px;
+        background: rgba(255, 255, 255, 0.1);
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+      }
+      .time {
+        font-size: 4rem;
+        margin: 0;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="clock">
+      <p>Heure actuelle :</p>
+      <p id="time" class="time">00:00:00</p>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>

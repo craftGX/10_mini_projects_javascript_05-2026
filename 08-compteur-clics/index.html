@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Compteur de Clics</title>
+    <style>
+      body {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+        background: #fff7ed;
+        font-family: Arial, sans-serif;
+      }
+      .counter {
+        background: white;
+        padding: 30px;
+        border-radius: 16px;
+        box-shadow: 0 12px 20px rgba(0, 0, 0, 0.08);
+        text-align: center;
+        width: 320px;
+      }
+      button {
+        width: 100%;
+        padding: 14px;
+        margin-top: 20px;
+        border: none;
+        border-radius: 12px;
+        background: #f97316;
+        color: white;
+        cursor: pointer;
+        font-size: 1rem;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="counter">
+      <h1>Compteur</h1>
+      <p id="count">0</p>
+      <button id="clickButton">Cliquez ici</button>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>

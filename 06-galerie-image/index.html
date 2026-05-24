@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Galerie d'Images</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        background: #efefef;
+        padding: 40px;
+        display: flex;
+        justify-content: center;
+      }
+      .gallery {
+        background: white;
+        padding: 20px;
+        border-radius: 12px;
+        width: 360px;
+        box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12);
+      }
+      .main-image {
+        width: 100%;
+        border-radius: 10px;
+      }
+      .thumbnails {
+        display: flex;
+        justify-content: space-between;
+        margin-top: 10px;
+      }
+      .thumbnails img {
+        width: 70px;
+        height: 70px;
+        object-fit: cover;
+        border-radius: 8px;
+        cursor: pointer;
+        border: 2px solid transparent;
+      }
+      .thumbnails img.active {
+        border-color: #3b82f6;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="gallery">
+      <img
+        id="mainImage"
+        class="main-image"
+        src="https://picsum.photos/id/1011/600/400"
+        alt="Image principale"
+      />
+      <div class="thumbnails">
+        <img
+          src="https://picsum.photos/id/1011/150/150"
+          data-large="https://picsum.photos/id/1011/600/400"
+          alt="Miniature 1"
+          class="active"
+        />
+        <img
+          src="https://picsum.photos/id/1012/150/150"
+          data-large="https://picsum.photos/id/1012/600/400"
+          alt="Miniature 2"
+        />
+        <img
+          src="https://picsum.photos/id/1013/150/150"
+          data-large="https://picsum.photos/id/1013/600/400"
+          alt="Miniature 3"
+        />
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Générateur de Couleur</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        background: #f0f9ff;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+      }
+      .container {
+        background: white;
+        padding: 24px;
+        border-radius: 16px;
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        text-align: center;
+        width: 320px;
+      }
+      button {
+        padding: 14px;
+        width: 100%;
+        border: none;
+        background: #2563eb;
+        color: white;
+        font-size: 1rem;
+        border-radius: 10px;
+        cursor: pointer;
+      }
+      .color-box {
+        margin-top: 20px;
+        height: 150px;
+        border-radius: 14px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        color: #111827;
+        font-weight: bold;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h1>Couleur aléatoire</h1>
+      <button id="generateButton">Générer une couleur</button>
+      <div id="colorBox" class="color-box">#FFFFFF</div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
